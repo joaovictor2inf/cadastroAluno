@@ -1,4 +1,17 @@
 <?php
+$servername = "localhost";
+$username = "root";
+$password = "Seemg@1222017";
+$dbname = "aulaphp";
+
+// Create connection
+$conn = new mysqli($servername, $username, $password, $dbname);
+
+// Check connection
+if ($conn->connect_error) {
+    die("Connection failed: " . $conn->connect_error);
+}
+echo "Connected successfully";
 ?>
 <!DOCTYPE html>
 <html lang="pt-BR">
@@ -15,7 +28,7 @@
 <body>
 <h2>Cadastro do Aluno</h2>
 
-<form action="aulaPhP.php" method="post">
+<form action="atividade%20de%20cadastro.php" method="post">
 
     <label for="nome">Nome:</label><br>
     <input type="text" id="nome" name="nome" required><br><br>
@@ -34,4 +47,6 @@
 </form>
 </body>
 </html>
+
+
 
